@@ -1,0 +1,27 @@
+{
+  "name": "ratecraft-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2027 Freelance Rate, Quarterly Tax & 3-Tier Proposal Calculator CLI",
+  "main": "bin/ratecraft.js",
+  "bin": {
+    "ratecraft": "./bin/ratecraft.js"
+  },
+  "scripts": {
+    "start": "node bin/ratecraft.js"
+  },
+  "keywords": [
+    "freelance",
+    "pricing",
+    "calculator",
+    "tax",
+    "solopreneur",
+    "proposal",
+    "cli"
+  ],
+  "license": "MIT",
+  "homepage": "https://ratecraft-2027.cloud.run",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seti312/ratecraft-freelance-pricing-2027.git"
+  }
+}
